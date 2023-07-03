@@ -25,7 +25,7 @@ En este repositorio van a encontrar toda la práctica realizada en la clase de *
 
 ---
 
-## PYTHON
+## <img width="48" height="48" src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1"/> PYTHON
 
 📖 Clases:
 
@@ -53,7 +53,7 @@ En este repositorio van a encontrar toda la práctica realizada en la clase de *
 
 ---
 
-## JAVASCRIPT
+## <img width="48" height="48" src="https://img.icons8.com/color/48/javascript--v1.png" alt="javascript--v1"/> JAVASCRIPT
 
 📖 Clases:
 
