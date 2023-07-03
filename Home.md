@@ -2,6 +2,26 @@
 
 En este repositorio van a encontrar toda la práctica realizada en la clase de **Laboratorio 3** de la Tecnicatura Universitaria en Programación
 
+## Integrantes:
+
+- [Ahumada, Brian](https://github.com/brianahumada)                        
+
+- [Alancay, Abel Matias](https://github.com/matias9486)                
+
+- [Alsina, Maximiliano Gabriel](https://github.com/MalsinaG)   
+
+- [Berrini, Alejandro](https://github.com/AlejandroEB89)                 
+
+- [Calle, Sonia](https://github.com/SoCalle) 
+
+- [Chavez, Rodrigo](https://github.com/RodrigoChavez1986)                       
+
+- [Costa, Maria Eugenia](https://github.com/eugenia1984)              
+
+- [Navarro, Lucas](https://github.com/LucasNavarro01)                                            
+
+- [Sanguinetti Flores, Pablo](https://github.com/Pablo1653)
+
 
 ---
 
@@ -14,6 +34,22 @@ En este repositorio van a encontrar toda la práctica realizada en la clase de *
 - clase 2: [Manejo de archivos](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/Clase_02/Leccion2)
 
 - clase 3: [Proyecto catálogo de películas](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/Clase_03)
+
+- clase 4: [postgresql](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/Clase_04/Leccion04/BD)
+
+- clase 5: [Registros con Postgresql y PythonLección](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/clase_05)
+
+- clase 6: [Transacciones en Postgresql y PythonLección ](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/clase_06)
+
+- clase 7: [Capa de Datos: Logging y Postgresql Parte 1 ](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/clase_07)
+
+- clase 8: [Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/Clase_08)
+
+- clase 9: [Capa de Datos Parte 3](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/clase_09)
+
+- clase 10: [pool de conexiones con Python y Postgresql](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/Clase_10/capa_datos_persona)
+
+- clase 11: [Pool de conexion - parte 2](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/python/Clase_11)
 
 ---
 
@@ -38,5 +74,7 @@ En este repositorio van a encontrar toda la práctica realizada en la clase de *
 - clase 8: [static](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/javascript/clase8-static-js)
 
 - clase 9: [herencia](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/javascript/clase9herencia)
+
+- clase 10: [Proyecto Ventas](https://github.com/CodeSystem2022/ERROR-404-LABORATORIO3/tree/main/javascript/clase10-proyecto-ventas)
 
 ---
